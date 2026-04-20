@@ -1,0 +1,25 @@
+{
+  "id": "45120",
+  "url": "https://dm.takaratomy.co.jp/rule/qa/45120/",
+  "crawled_at": "2026-03-18T00:38:17.181150",
+  "question": "《文藍月 Eine k'Reine》が出たターンに、その「ハイパー化」を使って自分のクリーチャーをタップできますか？",
+  "answer": "いいえ、できません。ハイパーモードを解放しているクリーチャーの「ハイパー化」は起動できません。",
+  "date": "",
+  "related_cards": [
+    "《文藍月 Eine k'Reine》"
+  ],
+  "verification": {
+    "verified_at": "2026-04-12T00:47:04.058587",
+    "model": "claude-sonnet-4-6",
+    "rule_references": [
+      {
+        "section": "816.2d",
+        "quote": "ハイパーモードを解放している間、そのクリーチャーが持つハイパー化は起動できません。",
+        "relevance": "ハイパーモードを解放しているクリーチャーのハイパー化は起動できないという回答の直接根拠"
+      }
+    ],
+    "qa_only_content": null,
+    "confidence": "high",
+    "reasoning": "回答の内容はルール816.2dに明示的に記載されており、Q&A独自の裁定は含まれない。《文藍月 Eine k'Reine》が出たターンにハイパーモードが解放されている状態でハイパー化を起動しようとする行為は、816.2dによって禁止されている。"
+  }
+}

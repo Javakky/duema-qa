@@ -1,0 +1,26 @@
+{
+  "id": "33224",
+  "url": "https://dm.takaratomy.co.jp/rule/qa/33224/",
+  "crawled_at": "2026-03-18T02:42:51.922181",
+  "question": "封印の付いた《Black Lotus》を、カードを選ぶ効果で選ぶことは出来ますか？類似例：《覇王の頭蓋 髑髏魔城》",
+  "answer": "はい、出来ます。封印の付いたクリーチャーは無視されますが、これはクリーチャーではないので無視されません。",
+  "date": "2025.12.19",
+  "related_cards": [
+    "《Black Lotus》",
+    "《覇王の頭蓋 髑髏魔城》"
+  ],
+  "verification": {
+    "verified_at": "2026-03-20T14:37:56.069619",
+    "model": "claude-sonnet-4-6",
+    "rule_references": [
+      {
+        "section": "116.2",
+        "quote": "封印の付いたクリーチャーは無視されます。",
+        "relevance": "封印によって「無視される」のはクリーチャーのみに限定されており、クリーチャーでない《Black Lotus》（Mono Artifact）には適用されないことの根拠"
+      }
+    ],
+    "qa_only_content": null,
+    "confidence": "high",
+    "reasoning": "回答の論理は「封印で無視されるのはクリーチャーのみ（116.2）→《Black Lotus》はArtifactでありクリーチャーでない→ゆえに無視されず選べる」という116.2の対偶的適用であり、ルール条項から一意に導出できる。QA独自の裁定は含まれない。"
+  }
+}
